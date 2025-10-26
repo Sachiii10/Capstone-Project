@@ -1,0 +1,73 @@
+{
+  "playlists": [
+    {
+      "_id": "1761492256143",
+      "title": "Workout Energy",
+      "description": "Pump-up songs for your gym or run.",
+      "songs": [
+        {
+          "_id": "1761492588790",
+          "title": "METAMORPHOSIS",
+          "artist": "Interworld",
+          "url": "https://youtu.be/lJvRohYSrZM?si=Lc_GZfBcE4azfwEG",
+          "createdAt": "2025-10-26T15:29:48.790Z"
+        },
+        {
+          "_id": "1761492625494",
+          "title": "AURA",
+          "artist": "Ogryzek",
+          "url": "https://youtu.be/AYeLloU1qjI?si=UEpHrHpEgeHZMpl-",
+          "createdAt": "2025-10-26T15:30:25.494Z"
+        }
+      ],
+      "createdAt": "2025-10-26T15:24:16.143Z",
+      "updatedAt": "2025-10-26T15:30:25.494Z"
+    },
+    {
+      "_id": "1761491970936",
+      "title": "Happy Hits",
+      "description": "Upbeat songs to lift your mood instantly.",
+      "songs": [
+        {
+          "_id": "1761492042819",
+          "title": "Can’t Stop the Feeling",
+          "artist": "Justin Timberlake",
+          "url": "https://youtu.be/ru0K8uYEZWw?si=gPpXBPi-u33dMpbv",
+          "createdAt": "2025-10-26T15:20:42.819Z"
+        },
+        {
+          "_id": "1761492098965",
+          "title": "Happy",
+          "artist": "Pharrell Williams",
+          "url": "https://youtu.be/ZbZSe6N_BXs?si=cNPNs4NKlzrvihyM",
+          "createdAt": "2025-10-26T15:21:38.965Z"
+        }
+      ],
+      "createdAt": "2025-10-26T15:19:30.936Z",
+      "updatedAt": "2025-10-26T15:21:38.965Z"
+    },
+    {
+      "_id": "1761491820389",
+      "title": "Sad & Reflective",
+      "description": "Emotional tracks for introspective moments.",
+      "songs": [
+        {
+          "_id": "1761491868877",
+          "title": "back to friends",
+          "artist": "sombr",
+          "url": "https://youtu.be/c8zq4kAn_O0?si=__x5ITC2sVKgxuRF",
+          "createdAt": "2025-10-26T15:17:48.877Z"
+        },
+        {
+          "_id": "1761491948392",
+          "title": "The Night We Met",
+          "artist": "Lord Huron",
+          "url": "https://youtu.be/KtlgYxa6BMU?si=I0cCeMQsS3zcCQBY",
+          "createdAt": "2025-10-26T15:19:08.392Z"
+        }
+      ],
+      "createdAt": "2025-10-26T15:17:00.389Z",
+      "updatedAt": "2025-10-26T15:19:08.392Z"
+    }
+  ]
+}

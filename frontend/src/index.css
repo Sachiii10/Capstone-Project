@@ -1,0 +1,3 @@
+/* Minimal base styles; Tailwind provided via CDN in index.html */
+html,body,#root { height: 100%; }
+#root { padding: 2rem; }

@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Playlist Manager</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // Error logging
+      window.onerror = function(msg, url, line) {
+        console.error('Error: ' + msg + '\nURL: ' + url + '\nLine: ' + line);
+        document.body.innerHTML += '<div style="color: red; padding: 20px;">Error: ' + msg + '</div>';
+      };
+    </script>
+    <style>
+      body { 
+        background: linear-gradient(135deg,#f8fafc,#eef2ff);
+        min-height: 100vh;
+      }
+      #root:empty::before {
+        content: "Loading...";
+        display: block;
+        padding: 20px;
+        color: #666;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
